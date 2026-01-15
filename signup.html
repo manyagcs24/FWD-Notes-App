@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>NoteKeeper — Create account</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="auth-body">
+  <a class="back-btn" href="index1.html">
+  ← Back
+</a>
+
+  <main class="auth-layout" role="main">
+    <section class="auth-side">
+      <div class="brand-block">
+        <div class="brand-mark">NoteKeeper</div>
+        <p class="brand-lead">Contribute to a focused, campus-only notes library.</p>
+      </div>
+
+      <div class="angle-decor left-decor" aria-hidden="true"></div>
+
+      <div class="panel-features">
+        <h3>One account. Many notes.</h3>
+        <p class="muted">Register with your institute email to maintain quality and relevance.</p>
+
+        <ol>
+          <li>Share PDF notes using Google Drive links</li>
+          <li>Categorise notes using tags for easy discovery</li>
+          <li>Explore, upvote, and manage notes shared by fellow students</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="auth-panel">
+      <div class="card">
+        <h2 class="card-title">Create account</h2>
+        <p class="card-sub">Register with your official college email</p>
+
+        <form id="signupForm" class="form" novalidate>
+          <label class="label" for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@bmsce.ac.in" required autocomplete="email" />
+
+          <label class="label" for="password">Password</label>
+          <input id="password" name="password" type="password" placeholder="Create a password" required autocomplete="new-password" />
+
+          <label class="label" for="confirmPassword">Confirm password</label>
+          <input id="confirmPassword" name="confirmPassword" type="password" placeholder="Re-enter password" required autocomplete="new-password" />
+
+          <p id="error" class="error" aria-live="polite"></p>
+
+          <div class="actions">
+            <button id="signupBtn" class="btn primary" type="submit">Create account</button>
+            <a class="link" href="index.html">Already have an account?</a>
+          </div>
+        </form>
+      </div>
+
+      <div class="angle-decor right-decor" aria-hidden="true"></div>
+    </section>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

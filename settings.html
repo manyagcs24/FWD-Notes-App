@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Settings • noteKeeper</title>
+  <link rel="stylesheet" href="settings.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">noteKeeper</div>
+    <a href="index3.html" class="back-btn">← Back</a>
+  </nav>
+
+  <!-- PAGE -->
+  <main class="settings-page">
+
+    <h1>Settings</h1>
+    <p class="subtitle">Manage your account and security preferences</p>
+
+    <!-- ACCOUNT INFO -->
+    <div class="setting-card">
+      <h2>Account Information</h2>
+
+      <div class="field">
+        <label>Email</label>
+        <input id="userEmail" type="text" disabled />
+      </div>
+
+      <div class="field">
+        <label>Username</label>
+        <input id="username" type="text" disabled />
+      </div>
+    </div>
+
+    <!-- CHANGE PASSWORD -->
+    <div class="setting-card">
+      <h2>Change Password</h2>
+
+      <form id="passwordForm">
+        <div class="field">
+          <label>Current Password</label>
+          <input id="current-password" type="password" required />
+        </div>
+
+        <div class="field">
+          <label>New Password</label>
+          <input id="new-password" type="password" required />
+        </div>
+
+        <div class="field">
+          <label>Confirm New Password</label>
+          <input id="confirm-password" type="password" required />
+        </div>
+
+        <button type="submit" class="primary-btn">
+          Update Password
+        </button>
+      </form>
+    </div>
+
+    <!-- SESSION -->
+    <div class="setting-card danger">
+      <h2>Session</h2>
+
+      <button id="logoutBtn" class="danger-btn">
+        Log Out
+      </button>
+    </div>
+
+  </main>
+
+  <script src="settings.js"></script>
+</body>
+</html>

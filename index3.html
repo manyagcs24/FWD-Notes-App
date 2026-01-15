@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>noteKeeper</title>
+
+  <link rel="stylesheet" href="style3.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- ================= SIDEBAR TOGGLE ================= -->
+  <input type="checkbox" id="sideMenuToggle" class="menu-toggle-checkbox">
+  <label for="sideMenuToggle" class="side-overlay"></label>
+
+  <!-- ================= SIDEBAR ================= -->
+  <aside id="sideMenu" class="side-menu">
+    <div class="side-menu-header">
+      <span class="menu-title">Menu</span>
+      <label for="sideMenuToggle" class="close-menu-btn">✕</label>
+    </div>
+
+    <nav>
+
+
+      <div class="side-menu-item">
+        <span class="icon">📄</span>
+        <a href="sharednotes.html">My Shared Notes</a>
+      </div>
+
+      <div class="side-menu-item">
+        <span class="icon">⚙️</span>
+        <a href="settings.html">Settings</a>
+      </div>
+    </nav>
+  </aside>
+
+  <!-- ================= MODAL TOGGLE ================= -->
+  <input type="checkbox" id="newNoteToggle" class="modal-toggle-checkbox">
+  <label for="newNoteToggle" class="modal-overlay"></label>
+
+  <!-- ================= CREATE / EDIT NOTE MODAL ================= -->
+  <div class="modal-box">
+    <div class="modal-header">
+      <h2 id="modalTitle">Create New Note</h2>
+      <label for="newNoteToggle" class="modal-close">×</label>
+    </div>
+
+    <p class="modal-subtitle">
+      Upload your notes as a PDF via Google Drive and share them with the community.
+    </p>
+
+    <form class="modal-form">
+
+      <label class="modal-label">Title *</label>
+      <input id="noteTitle" type="text" class="modal-input" required>
+
+      <label class="modal-label">Description *</label>
+      <textarea id="noteContent" class="modal-textarea" required></textarea>
+
+      <label class="modal-label">Tags *</label>
+      <input id="noteTags" type="text" class="modal-input" placeholder="e.g. DBMS, OS, Web">
+
+      <label class="modal-label">Google Drive PDF Link</label>
+      <input id="noteDriveLink" type="text" class="modal-input">
+
+      <div class="modal-footer">
+        <button type="button" id="deleteNoteBtn" class="delete-btn" style="display:none;">
+          🗑 Delete
+        </button>
+
+        <div class="modal-actions">
+          <label for="newNoteToggle" class="cancel-btn">Cancel</label>
+          <button id="submitNoteBtn" type="submit" class="create-btn">
+            Create Note
+          </button>
+        </div>
+      </div>
+
+    </form>
+  </div>
+
+  <!-- ================= TOP NAVBAR ================= -->
+  <header class="navbar">
+    <div class="nav-left">
+      <label for="sideMenuToggle" class="menu-btn">☰</label>
+      <span class="logo">noteKeeper</span>
+    </div>
+
+    <div class="nav-right">
+      <span class="user-name" id="navbarUsername"></span>
+      <label for="newNoteToggle" class="new-note-btn">+ New Note</label>
+    </div>
+  </header>
+
+  <!-- ================= MAIN CONTENT ================= -->
+  <main class="page">
+
+    <h1>Explore Notes</h1>
+    <p class="subtitle">
+      Discover and learn from community–shared PDF notes
+    </p>
+
+    <!-- SEARCH -->
+    <div class="search-wrapper">
+      <span class="search-icon">🔍</span>
+      <input
+        id="searchInput"
+        type="text"
+        placeholder="Search by title, tag, or description..."
+      >
+    </div>
+
+    <!-- SORT -->
+    <div class="sort-row">
+      <button id="sortUpvotes" class="sort-btn active">
+        Sort by Upvotes
+      </button>
+      <button id="sortDate" class="sort-btn">
+        Sort by Date
+      </button>
+    </div>
+
+    <!-- NOTES -->
+    <section id="notesContainer" class="notes-list"></section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

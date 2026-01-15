@@ -1,0 +1,146 @@
+:root {
+  --blue: #2563eb;
+  --bg: #f7fafd;
+  --card: #ffffff;
+  --border: #e5e7eb;
+  --text: #1f2937;
+  --muted: #6b7280;
+  --danger: #dc2626;
+  --radius: 14px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* NAVBAR */
+.navbar {
+  height: 60px;
+  background: var(--blue);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 22px;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.back-btn {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* PAGE */
+.settings-page {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.settings-page h1 {
+  font-size: 28px;
+  margin-bottom: 4px;
+}
+
+.subtitle {
+  color: var(--muted);
+  margin-bottom: 30px;
+}
+
+/* CARDS */
+.setting-card {
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: 22px;
+  border: 1px solid var(--border);
+  margin-bottom: 24px;
+}
+
+.setting-card h2 {
+  font-size: 18px;
+  margin-bottom: 18px;
+}
+
+/* FIELDS */
+.field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+
+.field label {
+  font-size: 14px;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.field input {
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1.5px solid var(--border);
+  background: #f9fafb;
+  font-size: 15px;
+}
+
+.field input:disabled {
+  background: #eef2ff;
+  color: #374151;
+}
+
+/* BUTTONS */
+.primary-btn {
+  background: var(--blue);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  width: 100%;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.primary-btn:hover {
+  opacity: 0.9;
+}
+
+.danger-btn {
+  background: var(--danger);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  width: 100%;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.danger-btn:hover {
+  opacity: 0.9;
+}
+
+/* DANGER CARD */
+.setting-card.danger {
+  border: 1px solid #fecaca;
+  background: #fff5f5;
+}
+
+/* RESPONSIVE */
+@media (max-width: 500px) {
+  .settings-page {
+    margin: 20px auto;
+  }
+}

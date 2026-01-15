@@ -1,0 +1,417 @@
+/* ================= GLOBAL FIX (DO NOT REMOVE) ================= */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* ================= ROOT ================= */
+:root { 
+  --dark-pink: #CD2C58;
+  --light-pink: #E06B80;
+  --dark-cream: #FFC69D;
+  --light-cream: #FFE6D4;
+}
+
+/* ================= NAVBAR ================= */
+.header .navbar h2 {
+  font-family: sans-serif;
+  color: white;
+  text-align: left;
+}
+
+.navbar {
+  backdrop-filter: blur(12px); 
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2); 
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background: linear-gradient(to right, #59a1d8, #8bd194);
+}
+
+body {
+  margin: 0;
+  padding-top: 80px; 
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #62a8dd, #a9d9af);
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.nav-right-group {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.navbar ul {
+  margin: 0;
+  list-style: none;
+  display: flex;
+}
+
+.navbar a {
+  color: #f8f8ff;
+  text-decoration: none;
+  padding: 14px 20px;
+  border-radius: 50px;
+  transition: background-color 0.3s ease,
+              color 0.3s ease,
+              transform 0.2s ease,
+              box-shadow 0.3s ease;
+  font-weight: 500;
+}
+
+.navbar a:hover {
+  background: rgba(255, 255, 255, 0.25);
+  color: #fff;
+  transform: scale(1.05);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+}
+
+.navbar .nav-right-group a:hover {
+  background: rgba(255, 255, 255, 0.25);
+  transform: scale(1.05);
+  box-shadow: 0 4px 10px rgba(12, 11, 11, 0.3);
+}
+
+/* ================= SIDEBAR ================= */
+@media (max-width: 800px) {
+  .navbar ul {
+    display: none;
+  }
+
+  .svg-icon {
+    display: block;
+  }
+
+  .sidebar {
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    width: 250px;
+    z-index: 999;
+    background-color: rgba(255, 255, 255, 0.126);
+    backdrop-filter: blur(10px);
+    box-shadow: -10px 0 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+  }
+
+  .sidebar li {
+    width: 100%;
+    list-style-type: none;
+  }
+
+  .sidebar a {
+    width: 100%;
+    text-decoration: none;
+    display: block;
+    color: white;
+    padding: 14px 20px;
+    text-align: center;
+  }
+
+  .sidebar li a:hover {
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.25);
+  }
+}
+
+@media (min-width: 801px) {
+  .sidebar {
+    display: none;
+  }
+}
+
+/* ================= HERO SECTION ================= */
+.hero {
+  height: 90vh;
+  background: linear-gradient(to right, #62a8dd, #a9d9af);
+  text-align: center;
+  padding-top: 150px;
+  padding-left: 10%;
+  padding-right: 10%;
+  position: relative;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* BG ICONS */
+.hero::before,
+.hero::after {
+  content: "";
+  font-size: 80px;
+  color: #ffffff50;
+  position: absolute;
+  z-index: 0;
+}
+
+.hero::before {
+  top: 20%;
+  left: 10%;
+}
+
+.hero::after {
+  bottom: 20%;
+  right: 15%;
+}
+
+/* HERO TEXT */
+.hero h1,
+.typing-effect {
+  font-size: 68px;
+  font-weight: 600; 
+  color: white;
+  display: inline-block;
+  overflow: hidden;
+  white-space: nowrap;
+  border-right: 4px solid white;
+  animation: typing 1.5s steps(10, end) forwards,
+             blink 0.7s step-end infinite;
+}
+
+@keyframes typing {
+  from { width: 0; }
+  to   { width: 10ch; }
+}
+
+@keyframes blink {
+  50% { border-color: transparent; }
+}
+
+.hero p {
+  font-size: 18px;
+  color: white; 
+  max-width: 750px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+/* BUTTONS */
+.hero-buttons {
+  margin-top: 35px;
+  position: relative;
+  z-index: 1;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 28px;
+  border-radius: 8px;
+  font-size: 17px;
+  margin: 10px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.primary {
+  background: white;
+  color: #7c86cb;
+}
+
+.primary:hover {
+  transform: scale(1.05);
+}
+
+.secondary {
+  background: white;
+  color: #7c86cb;
+}
+
+.secondary:hover {
+  transform: scale(1.05);
+}
+
+/* ================= HOW IT WORKS (UNCHANGED) ================= */
+.work-section {
+  text-align: center;
+  padding: 80px 10%;
+  margin-top: 50px;
+  background: rgb(234, 233, 233);
+}
+
+.work-section h3 {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.work-section p {
+  font-size: 15px;
+  color: #555;
+  max-width: 700px;
+  margin: 0 auto 40px auto;
+}
+
+.work-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  margin-bottom: 40px;
+}
+
+.row3 {
+  grid-template-columns: repeat(3, 1fr);
+  justify-items: start;
+}
+
+.card {
+  position: relative;
+  padding: 28px;
+  border-radius: 18px;
+  box-shadow: 0px 4px 20px rgba(0,0,0,0.08);
+  text-align: left;
+  width: 100%;
+  max-width: 340px;
+  transition: 0.3s;
+  margin-bottom: 20px;
+}
+
+.card .step-number {
+  position: absolute;
+  top: 18px;
+  right: 22px;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #97999a;
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.card h4 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 15px;
+  color: #666;
+}
+
+.card1, .card3, .card6, .card7 {
+  background: linear-gradient(to right, #93bedf, rgb(188, 222, 228));
+}
+
+.card2, .card4, .card5 {
+  background: linear-gradient(to right, #b5e9c7, rgb(184, 208, 194));
+}
+
+/* ================= CONTACT SECTION (FIXED ONLY WIDTH) ================= */
+.contact-section {
+  padding: 80px 20px;
+  text-align: center;
+  background-color: white;
+  width: 100%;
+  max-width: 100%;
+}
+
+.contact-box {
+  margin: 40px auto 0;
+  background: #eaf7ff;
+  padding: 40px;
+  border-radius: 20px;
+  max-width: 650px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+.contact-box h3 {
+  margin-bottom: 20px;
+}
+
+.contact-box form input,
+.contact-box form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 18px;
+  border-radius: 10px;
+  border: 1px solid #ccd;
+  outline: none;
+}
+
+.contact-box textarea {
+  height: 120px;
+  resize: none;
+}
+
+.contact-box button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #0077cc;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-box button:hover {
+  background: #005fa3;
+}
+
+/* ================= CTA SECTION (FIXED ONLY WIDTH) ================= */
+.cta-section {
+  background: rgb(234, 233, 233);
+  padding: 10px 20px;
+  text-align: center;
+  width: 100%;
+  max-width: 100%;
+}
+
+.cta-box {
+  background: linear-gradient(to right, #62a8dd, #4a8cd2);
+  color: white;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 60px 40px;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.cta-box h3 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.cta-box p {
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto 30px auto;
+  opacity: 0.9;
+}
+
+.cta-primary-btn {
+  background-color: white;
+  color: #62a8dd;
+  font-weight: 700;
+  padding: 15px 40px;
+  border-radius: 10px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  text-decoration: none;
+}
+
+.cta-primary-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}

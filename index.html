@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>NoteKeeper — Sign in</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="auth-body">
+  <a class="back-btn" href="index1.html">
+  ← Back
+</a>
+
+  <main class="auth-layout" role="main">
+    <section class="auth-side">
+      <div class="brand-block">
+        <div class="brand-mark">NoteKeeper</div>
+        <p class="brand-lead">Organise, discover and share study notes with your batch.</p>
+      </div>
+
+      <div class="angle-decor left-decor" aria-hidden="true"></div>
+
+      <div class="panel-features">
+        <h3>Built for campus study</h3>
+        <p class="muted">Search by subject, keep favorites, and upload reference material for others.</p>
+
+        <ol>
+          <li>Organise notes with clear titles, descriptions, and tags</li>
+          <li>Discover useful notes shared by your batchmates</li>
+          <li>Share and review notes responsibly within the campus community</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="auth-panel">
+      <div class="card">
+        <h2 class="card-title">Sign in</h2>
+        <p class="card-sub">Use your official college email</p>
+
+        <form id="loginForm" class="form" novalidate>
+          <label class="label" for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@bmsce.ac.in" required autocomplete="username" />
+
+          <label class="label" for="password">Password</label>
+          <input id="password" name="password" type="password" placeholder="Password" required autocomplete="current-password" />
+
+          <p id="error" class="error" aria-live="polite"></p>
+
+          <div class="actions">
+            <button id="loginBtn" class="btn primary" type="submit">Sign in</button>
+            <a class="link" href="signup.html">Create account</a>
+          </div>
+        </form>
+      </div>
+
+      <div class="angle-decor right-decor" aria-hidden="true"></div>
+    </section>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

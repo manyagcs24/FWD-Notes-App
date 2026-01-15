@@ -1,0 +1,135 @@
+body {
+  margin: 0;
+  font-family: Inter, sans-serif;
+  background: #f7fafd;
+  color: #1f2933;
+}
+
+/* NAVBAR */
+.navbar {
+  background: #2563eb;
+  color: white;
+  padding: 16px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-weight: 600;
+  font-size: 20px;
+}
+
+.back-btn {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* HEADER */
+.header-section {
+  text-align: center;
+  padding: 40px 20px 20px;
+}
+
+.header-section h1 {
+  margin-bottom: 6px;
+}
+
+.header-section p {
+  color: #6b7280;
+}
+
+/* NOTES */
+.notes-container {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* NOTE CARD */
+.note-card {
+  background: white;
+  border-radius: 14px;
+  padding: 22px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+}
+
+.note-title {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.note-text {
+  color: #6b7280;
+  margin-bottom: 12px;
+}
+
+.note-tags {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.note-tag {
+  background: #e0edff;
+  color: #2563eb;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+.drive-link {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: #2563eb;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+/* FOOTER */
+.note-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.note-meta {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+/* ACTIONS */
+.note-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.edit-btn,
+.delete-btn {
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.edit-btn {
+  background: #eef2ff;
+  color: #4338ca;
+}
+
+.delete-btn {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+/* EMPTY STATE */
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  color: #6b7280;
+}
